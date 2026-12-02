@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\bus\\thongkebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\bus\\thongkebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\bus\\phieuxuatbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\bus\\phieuxuatbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\dal\\thongkedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\dal\\thongkedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\dal\\phieuxuatdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\dal\\phieuxuatdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\dal\\dbconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\dal\\dbconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\dto\\phieuxuatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\dto\\phieuxuatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\dto\\chitietphieuxuatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\dto\\chitietphieuxuatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\gui\\frmlichsuxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\gui\\frmlichsuxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\gui\\frmlapphieuxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\gui\\frmlapphieuxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\gui\\frmbaocaothongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\gui\\frmbaocaothongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|d:\\vs c#\\khobachhoangocbich_tv3_mysql\\khobachhoangocbich_tv3\\khobachhoangocbich_tv3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33333333-4444-5555-6666-777777777703}|KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj|solutionrelative:khobachhoangocbich_tv3\\khobachhoangocbich_tv3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ThongKeBUS.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\BUS\\ThongKeBUS.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\BUS\\ThongKeBUS.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\BUS\\ThongKeBUS.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\BUS\\ThongKeBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:36.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PhieuXuatBUS.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\BUS\\PhieuXuatBUS.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\BUS\\PhieuXuatBUS.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\BUS\\PhieuXuatBUS.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\BUS\\PhieuXuatBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:35.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThongKeDAL.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DAL\\ThongKeDAL.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\DAL\\ThongKeDAL.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DAL\\ThongKeDAL.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\DAL\\ThongKeDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:33.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PhieuXuatDAL.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DAL\\PhieuXuatDAL.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\DAL\\PhieuXuatDAL.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DAL\\PhieuXuatDAL.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\DAL\\PhieuXuatDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:31.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBConnect.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DAL\\DBConnect.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\DAL\\DBConnect.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DAL\\DBConnect.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\DAL\\DBConnect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:30.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhieuXuatDTO.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DTO\\PhieuXuatDTO.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\DTO\\PhieuXuatDTO.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DTO\\PhieuXuatDTO.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\DTO\\PhieuXuatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:29.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChiTietPhieuXuatDTO.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DTO\\ChiTietPhieuXuatDTO.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\DTO\\ChiTietPhieuXuatDTO.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\DTO\\ChiTietPhieuXuatDTO.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\DTO\\ChiTietPhieuXuatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:28.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\GUI\\frmMain.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmMain.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\GUI\\frmMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:26.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmLichSuXuat.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmLichSuXuat.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\GUI\\frmLichSuXuat.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmLichSuXuat.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\GUI\\frmLichSuXuat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:25.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmLapPhieuXuat.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmLapPhieuXuat.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\GUI\\frmLapPhieuXuat.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmLapPhieuXuat.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\GUI\\frmLapPhieuXuat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:25.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmBaoCaoThongKe.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmBaoCaoThongKe.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\GUI\\frmBaoCaoThongKe.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\GUI\\frmBaoCaoThongKe.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\GUI\\frmBaoCaoThongKe.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:21.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\Program.cs",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\Program.cs",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\Program.cs",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:13.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KhoBachHoaNgocBich_TV3.csproj",
+              "DocumentMoniker": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj",
+              "RelativeDocumentMoniker": "KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj",
+              "ToolTip": "D:\\VS C#\\KhoBachHoaNgocBich_TV3_MySQL\\KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj",
+              "RelativeToolTip": "KhoBachHoaNgocBich_TV3\\KhoBachHoaNgocBich_TV3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T01:37:33.104Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
